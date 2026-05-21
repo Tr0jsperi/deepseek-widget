@@ -1,0 +1,16 @@
+# 环境变量（极其重要，防止 API Key 泄露）
+.env
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 操作系统和编辑器文件
+.DS_Store
+.vscode/
+.idea/
+
+# 编译/打包文件夹（以防未来使用 PyInstaller）
+build/
+dist/
+*.spec
